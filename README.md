@@ -274,7 +274,7 @@ The project serves as both a practical cybersecurity solution and an educational
 
 **Nandishwar**
 
-AI Developer | Cybersecurity Enthusiast
+Cybersecurity Enthusiast
 
 ---
 
